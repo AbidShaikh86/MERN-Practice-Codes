@@ -10,10 +10,11 @@ exports.getAllTasks = async (req, res) => {
         })
     }
 
-    res.status(200).json({
-        success: true,
-        data: task
-    })
+    // res.status(200).json({
+    //     success: true,
+    //     data: task
+    // })
+    res.json(task)
 
 }
 
@@ -28,10 +29,11 @@ exports.getTaskById = async (req, res) => {
         })
     }
 
-    res.status(200).json({
-        success: true,
-        data: task
-    })
+    // res.status(200).json({
+    //     success: true,
+    //     data: task
+    // })
+    res.json(task)
 }
 
 exports.addNewTask = async (req, res) => {
